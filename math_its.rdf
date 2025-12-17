@@ -1,0 +1,1777 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its/"
+     xml:base="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:math_its="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addressesError -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addressesError">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Error"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#adjustsToLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#adjustsToLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#appliesConcept -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#appliesConcept">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#exampleForKnowledgeLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#exampleForKnowledgeLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#WorkedExample"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedbackHasHint -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedbackHasHint">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#generatesFeedback -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#generatesFeedback">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Response"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Feedback"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#generatesReponse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#generatesReponse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Response"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasAttemptedProblem -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasAttemptedProblem">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasConcept -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasConcept">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasKnowledgeLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasKnowledgeLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasStudentProgress -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasStudentProgress">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentProgress"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#increasesStudentScore -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#increasesStudentScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#CorrectResponse"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptScore"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#LevelScore"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemHasAnswer -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemHasAnswer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemHasExample -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemHasExample">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#WorkedExample"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemHasSolution -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemHasSolution">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#requiresKnowledgeLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#requiresKnowledgeLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#requiresUnderstandingOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#requiresUnderstandingOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solutionHasStep -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solutionHasStep">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentGivesAnswer -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentGivesAnswer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#attemptsProblemId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#attemptsProblemId">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedBackMessage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedBackMessage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Feedback"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasDifficultyLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hasDifficultyLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operand1 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operand1">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operand2 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operand2">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemCorrectAnswer -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemCorrectAnswer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problemId">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#stepDescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#stepDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentAnswer -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentAnswer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentConceptScore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentConceptScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentId">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentScore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#studentScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Addition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Addition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionConstructiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionConstructiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionHint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionHint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionPositiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionPositiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PositiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSolution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSolution">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSteps -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSteps">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Borrowing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Borrowing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Carrying -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Carrying">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ComputationalError -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ComputationalError">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Error"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptScore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptScore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentProgress"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptualError -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptualError">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Error"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Feedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#CorrectResponse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#CorrectResponse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Response"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Counting -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Counting">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Division -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Division">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionConstructiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionConstructiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionHint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionHint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionPositiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionPositiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PositiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSolution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSolution">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSteps -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSteps">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Error -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Error"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Feedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Feedback"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#FullExample -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#FullExample">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#WorkedExample"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#IncorrectResponse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#IncorrectResponse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Response"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Integer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Integer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#LevelScore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#LevelScore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentProgress"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Multiplication -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Multiplication">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationConstructiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationConstructiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationHint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationHint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationPositiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationPositiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PositiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSolution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSolution">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSteps -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSteps">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#OperandOrder -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#OperandOrder">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PartiallySolved -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PartiallySolved">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#WorkedExample"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PositiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PositiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Feedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProceduralError -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProceduralError">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Error"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Remainder -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Remainder">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Concept"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Response -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Response"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Answer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentProgress -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentProgress"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubTractionPositiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubTractionPositiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PositiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Subtraction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Subtraction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Problem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionConstructiveFeedback -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionConstructiveFeedback">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConstructiveFeedback"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionHint -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionHint">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Hint"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSolution -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSolution">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Solution"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SolutionStep"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#WorkedExample -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#WorkedExample"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Expert -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Expert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#KnowledgeLevel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#add_hint_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#add_hint_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionHint"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addition_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addition_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Addition"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_add_1_1"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_add_1_1"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Novice</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:operand2>
+        <math_its:problemId>p1</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addition_48_37 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addition_48_37">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Addition"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_add_48_37"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_add_48_37"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept"/>
+        <math_its:hasDifficultyLevel>Intermediate</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">48</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</math_its:operand2>
+        <math_its:problemId>p5</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Borrowing"/>
+        <math_its:requiresKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Carrying"/>
+        <math_its:requiresKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computation_error_add_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computation_error_add_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ComputationalError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computation_error_mult -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computation_error_mult">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ComputationalError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computational_error_division -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computational_error_division">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ComputationalError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#concept_score_s3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#concept_score_s3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptScore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#concept_score_s8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#concept_score_s8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptScore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_add_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_add_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptualError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_borrowing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_borrowing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ConceptualError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Counting"/>
+        <math_its:requiresKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_100_4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_100_4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Division"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_100_4"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Expert</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</math_its:operand2>
+        <math_its:problemId>p8</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_23_5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_23_5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Division"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_23_5"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept"/>
+        <math_its:hasDifficultyLevel>Proficient</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</math_its:operand2>
+        <math_its:problemId>p4</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s2_p2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s2_p2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionConstructiveFeedback"/>
+        <math_its:feedbackHasHint rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_borrowing_intermediate"/>
+        <math_its:feedBackMessage>Not quite right. When the bottom digit is larger, you need to borrow from the next column. Try again!</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s3_p3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s3_p3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationPositiveFeedback"/>
+        <math_its:feedBackMessage>Excellent work! You correctly multiplied 6 and 7. Ready for a harder challenge?</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s4_p4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s4_p4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionConstructiveFeedback"/>
+        <math_its:feedbackHasHint rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_division_computational"/>
+        <math_its:feedBackMessage>Close, but check your calculation. How many times does 5 go into 23 exactly?</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s5_p5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s5_p5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionConstructiveFeedback"/>
+        <math_its:feedbackHasHint rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_carrying_novice"/>
+        <math_its:feedBackMessage>You wrote both digits in the result. When adding gives you a two-digit number, carry the tens digit to the next column</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s6_p6 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s6_p6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationConstructiveFeedback"/>
+        <math_its:feedbackHasHint rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_mult_computation"/>
+        <math_its:feedBackMessage>Check your arithmetic. Double-check 12 times 8 step by step</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s7_p7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s7_p7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubTractionPositiveFeedback"/>
+        <math_its:feedBackMessage>Perfect! You handled the borrowing correctly. Great work!</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s8_p8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s8_p8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionPositiveFeedback"/>
+        <math_its:feedBackMessage>Outstanding! You mastered this division problem. Try advanced problems next!</math_its:feedBackMessage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_addition_novice -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_addition_novice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_add_1_1"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_borrowing_intermediate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_borrowing_intermediate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_borrowing"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_carrying_novice -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_carrying_novice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_carrying_basic"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_carrying_proficient -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_carrying_proficient">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_carrying"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_division_computational -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_division_computational">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computational_error_division"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Expert"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_mult_computation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_mult_computation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#computation_error_mult"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Integer"/>
+        <math_its:requiresKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#level_score_s7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#level_score_s7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#LevelScore"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#multiplication_12_8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#multiplication_12_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Multiplication"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_12_8"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operandOrder_concept"/>
+        <math_its:hasDifficultyLevel>Expert</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</math_its:operand2>
+        <math_its:problemId>p6</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#multiplication_6_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#multiplication_6_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Multiplication"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_6_7"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_mult_6_7"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Proficient</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</math_its:operand2>
+        <math_its:problemId>p3</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operandOrder_concept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operandOrder_concept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#OperandOrder"/>
+        <math_its:requiresKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_add_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_add_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_add_48_37 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_add_48_37">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_100_4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_100_4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_23_5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_23_5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_12_8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_12_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">96</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_6_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_6_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">42</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_17_9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_17_9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_54_28 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_54_28">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_add_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_add_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProceduralError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_carrying -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_carrying">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProceduralError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_carrying_basic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#procedural_error_carrying_basic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProceduralError"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Remainder"/>
+        <math_its:requiresKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s2_p2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s2_p2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#IncorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s2_p2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s3_p3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s3_p3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#CorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s3_p3"/>
+        <math_its:increasesStudentScore rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#concept_score_s3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s4_p4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s4_p4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#IncorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s4_p4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s5_p5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s5_p5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#IncorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s5_p5"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s6_p6 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s6_p6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#IncorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s6_p6"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s7_p7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s7_p7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#CorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s7_p7"/>
+        <math_its:increasesStudentScore rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#level_score_s7"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s8_p8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s8_p8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#CorrectResponse"/>
+        <math_its:generatesFeedback rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#feedback_s8_p8"/>
+        <math_its:increasesStudentScore rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#concept_score_s8"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_add_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_add_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#steps_add_1_1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_add_48_37 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_add_48_37">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_add_48_37"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_mult_6_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_mult_6_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_mult_6_7"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_17_9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_17_9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_17_9"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_sub_17_9"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_add_48_37 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_add_48_37">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Add ones place: 8+7=15, write 5 and carry 1. Add tens: 4+3+1=8. Result is 85</math_its:stepDescription>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_mult_6_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_mult_6_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operandOrder_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Multiply 6 times 7 to get 42</math_its:stepDescription>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_17_9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_17_9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Since 7 is less than 9, borrow 1 from the tens place, making it 17 - 9 in the ones place</math_its:stepDescription>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_sub_17_9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_sub_17_9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</math_its:step>
+        <math_its:stepDescription>17 minus 9 equals 8</math_its:stepDescription>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#steps_add_1_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#steps_add_1_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#AdditionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>&quot;....&quot;</math_its:stepDescription>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <math_its:hasAttemptedProblem rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#addition_1_1"/>
+        <math_its:hasKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince"/>
+        <math_its:attemptsProblemId>p1</math_its:attemptsProblemId>
+        <math_its:studentId>s1</math_its:studentId>
+        <math_its:studentName>addtion_student</math_its:studentName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <math_its:hasAttemptedProblem rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_17_9"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+        <math_its:studentGivesAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s2_p2"/>
+        <math_its:attemptsProblemId>p2</math_its:attemptsProblemId>
+        <math_its:studentId>s2</math_its:studentId>
+        <math_its:studentName>intermediate_student</math_its:studentName>
+        <math_its:studentScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">65</math_its:studentScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <math_its:hasAttemptedProblem rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#multiplication_6_7"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#carrying_concept"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient"/>
+        <math_its:studentGivesAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s3_p3"/>
+        <math_its:attemptsProblemId>p3</math_its:attemptsProblemId>
+        <math_its:studentId>s3</math_its:studentId>
+        <math_its:studentName>proficient_student</math_its:studentName>
+        <math_its:studentScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">85</math_its:studentScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Student"/>
+        <math_its:hasAttemptedProblem rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_23_5"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#operandOrder_concept"/>
+        <math_its:hasConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept"/>
+        <math_its:hasKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Expert"/>
+        <math_its:studentGivesAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s4_p4"/>
+        <math_its:attemptsProblemId>p4</math_its:attemptsProblemId>
+        <math_its:studentId>s4</math_its:studentId>
+        <math_its:studentName>expert_student</math_its:studentName>
+        <math_its:studentScore rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">95</math_its:studentScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s2_p2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s2_p2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s2_p2"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s3_p3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s3_p3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s3_p3"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">42</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s4_p4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s4_p4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s4_p4"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s5_p5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s5_p5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s5_p5"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">715</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s6_p6 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s6_p6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s6_p6"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">86</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s7_p7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s7_p7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s7_p7"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s8_p8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#student_answer_s8_p8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#StudentAnswer"/>
+        <math_its:generatesReponse rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#response_s8_p8"/>
+        <math_its:studentAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</math_its:studentAnswer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_17_9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_17_9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Subtraction"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_17_9"/>
+        <math_its:problemHasExample rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#worked_example_subtraction"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_17_9"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Intermediate</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</math_its:operand2>
+        <math_its:problemId>p2</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_54_28 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_54_28">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Subtraction"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_54_28"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept"/>
+        <math_its:hasDifficultyLevel>Proficient</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">54</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</math_its:operand2>
+        <math_its:problemId>p7</math_its:problemId>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#worked_example_multiplication_partial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#worked_example_multiplication_partial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#PartiallySolved"/>
+        <math_its:exampleForKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#worked_example_subtraction -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#worked_example_subtraction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#FullExample"/>
+        <math_its:exampleForKnowledgeLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+
+    <!-- DIVISION PROBLEM: 36 ÷ 6 -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_36_6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Division"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_36_6"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_div_36_6"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Novice</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</math_its:operand2>
+        <math_its:problemId>p9</math_its:problemId>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_36_6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_div_36_6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_div_36_6"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_div_36_6">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Think: how many times does 6 fit into 36? Count by sixes: 6, 12, 18, 24, 30, 36. That's 6 times</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_division_novice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionHint"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Novince"/>
+    </owl:NamedIndividual>
+
+    <!-- SUBTRACTION PROBLEM: 82 - 47 -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_82_47">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Subtraction"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_82_47"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_82_47"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept"/>
+        <math_its:hasDifficultyLevel>Proficient</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">47</math_its:operand2>
+        <math_its:problemId>p10</math_its:problemId>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_82_47">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_82_47">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_82_47"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_sub_82_47"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_82_47">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#borrowing_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Can't subtract 7 from 2, so borrow from tens: 82 becomes 7 tens and 12 ones</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_sub_82_47">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</math_its:step>
+        <math_its:stepDescription>Now subtract: 12-7=5 in ones place, 7-4=3 in tens place. Answer is 35</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_subtraction_proficient">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionHint"/>
+        <math_its:addressesError rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#conceptual_error_borrowing"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Proficient"/>
+    </owl:NamedIndividual>
+
+    <!-- MULTIPLICATION PROBLEM: 9 × 8 -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#multiplication_9_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Multiplication"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_9_8"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_mult_9_8"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Intermediate</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</math_its:operand2>
+        <math_its:problemId>p11</math_its:problemId>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_mult_9_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_mult_9_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_mult_9_8"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_mult_9_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Multiply 9 times 8, which equals 72. Think of it as (10×8) - (1×8) = 80 - 8 = 72</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_multiplication_intermediate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#MultiplicationHint"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+
+    <!-- DIVISION WITH REMAINDER: 45 ÷ 7 -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#division_45_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Division"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_45_7"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_div_45_7"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept"/>
+        <math_its:hasDifficultyLevel>Intermediate</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</math_its:operand2>
+        <math_its:problemId>p12</math_its:problemId>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_div_45_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_div_45_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_div_45_7"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_div_45_7"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_div_45_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Find how many sevens fit into 45: 7×6=42, which is closest without going over</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step2_div_45_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#remainder_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</math_its:step>
+        <math_its:stepDescription>Answer is 6, with 3 left over as remainder (45-42=3)</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#hint_remainder_intermediate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#DivisionHint"/>
+        <math_its:adjustsToLevel rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Intermediate"/>
+    </owl:NamedIndividual>
+
+    <!-- SUBTRACTION: 30 - 15 -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#subtraction_30_15">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#Subtraction"/>
+        <math_its:problemHasAnswer rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_30_15"/>
+        <math_its:problemHasSolution rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_30_15"/>
+        <math_its:requiresUnderstandingOf rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#integer_concept"/>
+        <math_its:hasDifficultyLevel>Novice</math_its:hasDifficultyLevel>
+        <math_its:operand1 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</math_its:operand1>
+        <math_its:operand2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</math_its:operand2>
+        <math_its:problemId>p13</math_its:problemId>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#problem_answer_sub_30_15">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#ProblemAnswer"/>
+        <math_its:problemCorrectAnswer rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</math_its:problemCorrectAnswer>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#solution_sub_30_15">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSolution"/>
+        <math_its:solutionHasStep rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_30_15"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#step1_sub_30_15">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#SubtractionSteps"/>
+        <math_its:appliesConcept rdf:resource="http://www.semanticweb.org/sachin/ontologies/2025/11/math_its#counting_concept"/>
+        <math_its:step rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</math_its:step>
+        <math_its:stepDescription>Subtract ones: 0-5 needs borrowing, but simpler to think 30-15: take away 10, then take away 5 more, leaving 15</math_its:stepDescription>
+    </owl:NamedIndividual>
+
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
